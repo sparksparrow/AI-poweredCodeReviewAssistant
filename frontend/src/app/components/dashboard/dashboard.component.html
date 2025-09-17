@@ -1,0 +1,53 @@
+<div class="dashboard-container">
+  <h1>Welcome to AI Code Review Assistant</h1>
+  
+  <div class="dashboard-cards">
+    <mat-card class="dashboard-card">
+      <mat-card-header>
+        <mat-card-title>Quick Analysis</mat-card-title>
+        <mat-card-subtitle>Start analyzing your code</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <p>Upload your code or provide a repository URL to get started with AI-powered code analysis.</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-raised-button color="primary" routerLink="/analysis">
+          <mat-icon>code</mat-icon>
+          Start Analysis
+        </button>
+      </mat-card-actions>
+    </mat-card>
+
+    <mat-card class="dashboard-card">
+      <mat-card-header>
+        <mat-card-title>Analysis History</mat-card-title>
+        <mat-card-subtitle>View past analyses</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <p>Review your previous code analyses and track improvements over time.</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-raised-button color="accent" routerLink="/history">
+          <mat-icon>history</mat-icon>
+          View History
+        </button>
+      </mat-card-actions>
+    </mat-card>
+
+    <mat-card class="dashboard-card">
+      <mat-card-header>
+        <mat-card-title>Notifications</mat-card-title>
+        <mat-card-subtitle>Stay updated</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <p>Check your notifications for analysis results and system updates.</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-raised-button color="warn" routerLink="/notifications">
+          <mat-icon>notifications</mat-icon>
+          View Notifications
+        </button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>
